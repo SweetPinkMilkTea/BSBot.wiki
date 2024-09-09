@@ -1,38 +1,30 @@
-# Usage
-
 Shenzhia has many different commands. This section explains what every command does.
 
 ## Regular Commands
 
 ### `/autosync`
-Autosync automatically requests profile data for you. Once the command is passed by a user, the `update` key in their data is set to `True`.
+Autosync automatically requests profile data for you. Once the command is passed by a user it will stay active indefinitely.
 
 This command can only be used, if a user:
 - has linked at least one profile
 - has successfully executed a `/performance` command while their tag was linked
 
-> [!TIP]
-> Behaviour of Autosync itself can be found/adjusted under the `autosync()` coroutine.
-
 ### `/bling`
 Get information on how much bling you will get next trophy reset. Also displays how much trophies you will lose as well.
 
 ### `/gallery`
-Shows all Shenzhia-Artwork that has been done by artists.
+Shows all Shenzhia artwork that has been done by artists.
 
 ### `/history`
-> [!NOTE]
-> This command is incomplete but functional. It will be expanded upon in the future.
 
 Displays your Trophy/TSR-Progression in a graph.
-You can choose if the graph shows the last 30 days or all available data with the `timespan` argument.
-
-All generated graphs are saved in `./graphs` until they are overwritten. Graphs are saved per user and display mode.
+You can choose if the graph shows the last 30 or 90 days or all available data with the `timespan` argument.
 
 ### `/hyperchargecount`
 > [!NOTE]
 > - This command is sadly necessary, as the Brawl Stars API does not transmit any data containing Hypercharges.
 > - This command can only be executed by uses who have linked at least one profile.
+> - This command is used for interacting with `/progression`.
 
 Set how many Hypercharges you currently have. Either set explicitly or add onto an existing record.
 
@@ -44,22 +36,9 @@ Shows the 9 best users of Shenzhia by their highest achieved TSR.
 
 Updates to the leaderboard occur when the `bs_player_leaderboard()` coroutine runs (every 3 hours).
 
-### `/listing`
-Use this command to add/remove yourself to/from a server wide list.
-
-This list can be used for many reasons - like giveaways, participation checks or anything else.
-
-As a list admin, additional configurations can be made:
-- `clear` - Completely wipe the list clean.
-- `lock` - No further changes can be made to the list.
-- `restrict` - Only users with at least 1 profile link can join the list.
-
-> [!TIP]
-> To access the admin commands, enter your Discord username in the `listadmins` symbol. This will likely however be moved to an external file.
-
 ### `/matchanalysis`
 > [!TIP]
-> Terms specific to Shenzhia are used here. Use the [Glossary](#glossary) to search them up.
+> Terms specific to Shenzhia are used here. View the `Terms` section in this wiki to search them up.
 
 Gets a match from your (or the specified profiles) battle log and analyses all of its participants like in `/performance`.
 
@@ -74,11 +53,11 @@ The following is displayed when running the command:
   - Average TSR
 
 > [!NOTE]
-> Evaluation is only available for 3v3 or Solo Showdown matches with all player slots filled. 
+> Evaluation is only available for 3v3, 5v5 or Solo Showdown matches with all player slots filled. 
 
 ### `/performance`
 > [!TIP]
-> Terms specific to Shenzhia are used here. Use the [Glossary](#glossary) to search them up.
+> Terms specific to Shenzhia are used here. View the `Terms` section in this wiki to search them up.
 
 Evaluates your profile on the basis of your Trophies and Ranked data ([within limits](##About-the-Brawl-Stars-API)).
 
@@ -93,20 +72,13 @@ The following is displayed when running the command:
   - The brawlers individually calculated TSR
 - If not the first request, the difference of Trophies (and TSR, if applicable) to the previous request
 - Your last and highest scanned Ranked rank.
-> [!NOTE]
-> Ranked data is unreliable to get and will differ from expected results. View more info [here](##About-the-Brawl-Stars-API).
-- Your win rate and current win/loss streak
+- Your win rate and current win/loss streak - derived from your log
 - Autosync status (Available for linked profiles in Slot 1 of a user)
-- ABT, ABP, SDR, WD and SF (Read more about them in the [Glossary](#glossary))
+- ABT, ABP, SDR, WD and SF (Read more about them in the `Terms` section in this wiki.)
 
 Certain information may not be shown under certain circumstances, either if they are not available or if certain conditions are (not) met.
 
 If multiple profiles are linked, all of them are requested simultaneously. Switch viewing profiles with the arrow buttons available under the sent embed.
-
-
-### `/poll`
-> [!IMPORTANT]
-> This command is broken. It will get fixed in the future.
 
 ### `/profilelink`
 Adds or removes a tag to your linked profiles or lists all of your current linked profiles (depending on what is passed in `mode`).
@@ -146,7 +118,7 @@ Seperate arguments with `,`.
 > Avoid using leading or trailing commas, as well as commas inside arguments to prevent unexpected results.
 
 ### `/status`
-Tests the connection to the Brawl Stars API (and by extension if the bot is alive).
+Tests the connection to the APIs (and by extension if the bot is alive).
 
 Displays errors when they occur.
 
@@ -158,7 +130,7 @@ Returns all Brawl Stars Profiles that are linked to the specified Discord User-I
 > Any commands not explained here are only for testing purposes and do not have any utility.
 
 > [!CAUTION]
-> Most of the commands in this section have a major (indirect) impact on the operation of the bot. Take precautions to not let malicious actors access these commands!
+> Most of the commands in this section have a major (indirect) impact on the operation of the bot. Take precautions to not let malicious actors access these commands.
 
 ### `/close`
 Ends the program. Useful if you don't have access to the host at the time.
@@ -171,7 +143,7 @@ Get any file within the `shenzhia` directory. To get a file in a subdirectory, u
 Setting `listdir` to `True` will instead list everything inside the directory specified in `query`.
 
 ### `/forcerefresh`
-Rerun a task ahead of scedule. This doesn't affect the regular excutions of the task.
+Rerun a task ahead of schedule. This doesn't affect the regular executions of the task.
 
 ### `/ip`
 Show the IPv4 Address currently in use by the host device running the bot.
@@ -189,14 +161,6 @@ Rewrites the constants that are set at the beginning of the program.
 
 > [!TIP]
 > For devs: If any additional constants are added, adding the load process within the coroutine is a good idea.
-
-### `/reset_ranked_elo`
-> [!NOTE]
-> This command will be removed once accurate ranked data is used.
-
-Sets the `current` key for everyone's saved ranked data to 0 (Effectively showing "Unranked").
-
-This action is irreversible unless a backup was made.
 
 ### `/say`
 Let the bot say anything wherever you want.
