@@ -13,7 +13,7 @@ If neither of these conditions are met, the reference will be displayed in plain
 
 To get Emoji references:
 ### Server
-Send a message with a Backslash in front.
+Send a message with a Backslash in front of the emoji.
 ### Application
 Press the "Copy Markdown" button of the Emoji in the Emoji Section of your Application
 
