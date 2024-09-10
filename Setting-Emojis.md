@@ -39,7 +39,7 @@ The list of Emojis (and Examples used) is as follows:
 Here are all rank icons.
 | Rank | Icon |
 | --- | --- |
-| None |  |
+| None | ![](https://cdn.discordapp.com/emojis/1134890614635372675.webp?size=96&quality=lossless) |
 | E | ![](https://cdn.discordapp.com/emojis/1262541950561812601.webp?size=96&quality=lossless) |
 | D | ![](https://cdn.discordapp.com/emojis/1262542011576356915.webp?size=96&quality=lossless) |
 | D+ | ![](https://cdn.discordapp.com/emojis/1262542055326879858.webp?size=96&quality=lossless) |
