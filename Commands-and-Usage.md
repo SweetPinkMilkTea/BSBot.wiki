@@ -15,10 +15,27 @@ Get information on how much bling you will get next trophy reset. Also displays 
 ### `/gallery`
 Shows all Shenzhia artwork that has been done by artists.
 
+### `/gpt`
+> [!NOTE]
+> This command can only be used when an OpenAI API key has been set up.
+
+Allows for interacting with the GPT LLMs by OpenAI.
+Use `/gpt status` to check how much you can prompt, `/gpt prompt` to make your requests.
+
+> [!TIP]
+> Use the following options to further enhance your experience with the command.
+> | Option | Required Values | Default Value | Function|
+> | --- | --- | --- | --- |
+> | `export` | True/False | False | Create a text file with the response instead of sending in chat. Automatically enables self when the response is too long. |
+> | `model` | GPT 4o mini/GPT o1 mini | GPT 4o mini | The model of choice to use. |
+> | `temperature` | 0 - 200 | 0 | Level of focus on the prompt. The higher, the more randomness gets added to the response. |
+> | `chain` | True/False | False | If enabled, creates a conversation from all previous prompts/responses. Sending a "non-chain" will reset the conversation. |
+> | `cap`| True/False | True | If `True`, enforces a ~1k token limit on conversations. If a chain exists, `cap` will get automatically disabled. |
+
 ### `/history`
 
 Displays your Trophy/TSR-Progression in a graph.
-You can choose if the graph shows the last 30 or 90 days or all available data with the `timespan` argument.
+You can choose if the graph shows the last 30/90 days or all available data with the `timespan` argument.
 
 ### `/hyperchargecount`
 > [!NOTE]
@@ -35,6 +52,12 @@ Set how many Hypercharges you currently have. Either set explicitly or add onto 
 Shows the 9 best users of Shenzhia by their highest achieved TSR.
 
 Updates to the leaderboard occur when the `bs_player_leaderboard()` coroutine runs (every 3 hours).
+
+### `/mastery`
+
+Shows the 12 highest mastered brawlers of the selected profile. Also shows the amount of brawlers in every mastery tier.
+
+The selected Profile also gets assigned a MR (Mastery Rating). More info in the Terms.
 
 ### `/matchanalysis`
 > [!TIP]
