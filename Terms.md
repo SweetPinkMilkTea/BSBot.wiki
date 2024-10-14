@@ -114,3 +114,19 @@ SF stands for **Spiciness Factor**. It's uses as a representation on how "meta" 
 It's calculated by the bot-owner assigning tiers to every brawler. The more "meta" a brawler is, the lower the score.
 
 For SF, the top 9 brawlers of a players are used, while higher positions are weighted more.
+
+### MR
+
+MR stands for **Mastery Rating**. It rates your mastery completion across all of your brawlers.
+
+Like TSR, every Brawler gets their own rating first:
+
+When Mastery Points ≤ 24800:
+$Brawler MR = 0.0000000655609077*(Brawler Mastery^3)$
+
+When over full Mastery:
+$Brawler MR = 1000000 + (Brawler Mastery-24800)*0.1$
+
+All resulting values are weighted by quadratic function and added together afterwards.
+
+The rank cutoffs are identical to TSR.
