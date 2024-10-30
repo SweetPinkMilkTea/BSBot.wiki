@@ -2,16 +2,6 @@ Shenzhia has many different commands. This section explains what every command d
 
 ## Regular Commands
 
-### `/autosync`
-Autosync automatically requests profile data for you. Once the command is passed by a user it will stay active indefinitely.
-
-This command can only be used, if a user:
-- has linked at least one profile
-- has successfully executed a `/performance` command while their tag was linked
-
-### `/bling`
-Get information on how much bling you will get next trophy reset. Also displays how much trophies you will lose as well.
-
 ### `/gallery`
 Shows all Shenzhia artwork that has been done by artists.
 
@@ -124,21 +114,8 @@ With the `advanced` argument, more stricter requirements for brawlers to be cons
 > | 1 Star Power | 2 Star Powers |
 > | 2 Gears | 5 Gears |
 
-### `/randomimg`
-Sends a random image from imgur. Enabling `hidden` makes you able to spam this without regrets (probably)
-
-### `/roll`
-Roll virtual dice. The number of sides and amount of dice can be set within limits.
-- `maximum` : 1 - 9,999,999
-- `multiplier` : 1 - 10 (1 implied)
-
-### `/shuffle`
-Randomly chooses between different options in a passed list.
-
-Seperate arguments with `,`.
-
-> [!NOTE]
-> Avoid using leading or trailing commas, as well as commas inside arguments to prevent unexpected results.
+### `/seasonreset`
+Get information on what trophy box you will get next reset. Also displays how much trophies you will lose as well.
 
 ### `/status`
 Tests the connection to the APIs (and by extension if the bot is alive).
