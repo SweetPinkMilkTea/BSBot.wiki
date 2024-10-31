@@ -101,19 +101,6 @@ It's displayed like this: `t > w - f`
 > [!TIP]
 > Flukes are treated as ties. If any are present, the winrate shown will be adjusted, with the original one in parentheses.
 
-### SF
-
-> [!WARNING]
-> To set up SF, run `bs_spiciness.py` in `/extras`. 
->
-> The data used for SF has to be manually entered by hand (unless any automated process concerning Brawl Stars Tier Lists is found), preferably as fast as possible when the game balance changes.
-
-SF stands for **Spiciness Factor**. It's uses as a representation on how "meta" a player is playing by evaluating their top brawlers. It is by no means a measure of skill.
-
-It's calculated by the bot-owner assigning tiers to every brawler. The more "meta" a brawler is, the lower the score.
-
-For SF, the top 9 brawlers of a players are used, while higher positions are weighted more.
-
 ### MR
 
 MR stands for **Mastery Rating**. It rates your mastery completion across all of your brawlers.
