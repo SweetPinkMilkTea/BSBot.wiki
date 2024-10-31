@@ -5,7 +5,7 @@ TSR factors the Top 9 brawlers of a profile into account. The trophies of those 
 
 Next, all values are calculated using this formula (`x` representing the modified trophy values):
 
-$y = 2.0408163 × (x^2)$
+$y = 2.0408163 x^2$
 
 Resulting values under `0` are set to `0`.
 
