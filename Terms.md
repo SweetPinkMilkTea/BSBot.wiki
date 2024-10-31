@@ -5,13 +5,12 @@ TSR factors the Top 9 brawlers of a profile into account. The trophies of those 
 
 Next, all values are calculated using this formula (`x` representing the modified trophy values):
 
-$y = 1.\overline{7} × (x^2)$
+$y = 2.0408163 × (x^2)$
 
-Resulting values under `0` are set to `0`. Values exceeding `1,000,000` are set to `1,000,000` plus $x-750$
+Resulting values under `0` are set to `0`.
 
 > [!NOTE]
-> Effectively, 0 points are awarded at 500 Trophies (Tier 20) and 1M at 1250 (Tier 35)
-> Any trophies over 1250 are added on top of the max TSR at a 1:1 ratio (Example: 1300 -> 1M + 50)
+> Effectively, 0 points are awarded at 800 Trophies (Tier 42) and 1M at 1500 (Tier MAX + 500 extra)
 
 The now 9 (probably different) scores are then weighted by calculating $y = \frac{x}{a}$, with `x` being the score and `a` being the divisor derived as follows:
 
@@ -50,7 +49,7 @@ All calculated and weighted scores are now added together and result in a player
 | EX | ≥ 1,000,000 |
 
 > [!NOTE]
-> The highest rank (EX) can only be obtained if all 9 brawlers are ≥1250 trophies - regardless of TSR.
+> The highest rank (EX) can only be obtained if all 9 brawlers are ≥1500 trophies - regardless of TSR.
 
 ### SDR
 
